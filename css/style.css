@@ -1,0 +1,325 @@
+/* =========================
+   PALETA AMITHABA
+========================= */
+:root {
+  --verde-principal: #7da07f;
+  --verde-oscuro: #49675d;
+  --beige-suave: #decdac;
+  --gris-neutro: #686867;
+  --fondo-crema: #f6f1e6;
+  --fondo-soft: #f2ece0;
+}
+
+/* =========================
+   BASE
+========================= */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: var(--gris-neutro);
+  background-color: var(--fondo-crema);
+}
+
+h1, h2, h3 {
+  color: var(--verde-oscuro);
+}
+
+p {
+  line-height: 1.7;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header-brand {
+  height: 48px;
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 60px;
+  max-width: 60px;
+  object-fit: contain;
+  display: block;
+}
+
+.logo-text {
+  display: none;
+}
+
+/* =========================
+   NAV
+========================= */
+.nav-main {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.8rem;
+}
+
+.nav-main .nav-link {
+  padding: 0;
+  font-weight: 500;
+  color: var(--verde-oscuro);
+  transition: color 0.3s ease;
+}
+
+.nav-main .nav-link:hover {
+  color: var(--verde-principal);
+}
+
+/* =========================
+   OFFCANVAS
+========================= */
+.offcanvas {
+  background-color: var(--fondo-crema);
+}
+
+.offcanvas .nav-link {
+  color: var(--verde-oscuro);
+  font-weight: 500;
+}
+
+.offcanvas .nav-link:hover {
+  color: var(--verde-principal);
+}
+
+/* =========================
+   OFFSET PARA HEADER STICKY
+========================= */
+section {
+  scroll-margin-top: 90px;
+}
+
+/* =========================
+   SECCIONES GENERALES
+========================= */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 0.6rem;
+}
+
+.section-subtitle {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+  color: var(--gris-neutro);
+}
+
+.section-soft {
+  background-color: var(--fondo-soft);
+}
+
+/* =========================
+   HERO
+========================= */
+.hero-image {
+  position: relative;
+  background-image: url("../img/bienestar.png");
+  background-size: cover;
+  background-position: center top;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(103, 133, 123, 0.45),
+    rgba(222, 205, 172, 0.65)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.hero-logo {
+  max-width: 340px;
+  margin-bottom: 1.5rem;
+}
+
+.hero .lead {
+  color: #4f5f58;
+  font-size: 1rem;
+}
+
+/* =========================
+   BOTONES
+========================= */
+.btn-primary {
+  background-color: var(--verde-principal);
+  border: none;
+  border-radius: 30px;
+  padding: 0.6rem 1.8rem;
+  font-weight: 500;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--verde-oscuro);
+  transform: translateY(-2px);
+}
+
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--verde-oscuro);
+  box-shadow: none;
+  outline: none;
+}
+
+.btn-outline-primary {
+  border-color: var(--verde-principal);
+  color: var(--verde-principal);
+  border-radius: 30px;
+  padding: 0.45rem 1.6rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--verde-principal);
+  color: #ffffff;
+  border-color: var(--verde-principal);
+}
+
+/* =========================
+   SERVICIOS
+========================= */
+.service-card {
+  background-color: #faf7f2;
+  padding: 2.4rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.05);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+.service-icon {
+  font-size: 2.2rem;
+  color: var(--verde-principal);
+}
+
+.service-title {
+  font-size: 1.15rem;
+  margin-bottom: 0.6rem;
+}
+
+.service-text {
+  font-size: 0.95rem;
+  color: var(--gris-neutro);
+}
+
+/* =========================
+   PROGRAMAS PDF
+========================= */
+.pdf-card {
+  background-color: #faf7f2;
+  padding: 2.4rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.05);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.pdf-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+.pdf-icon {
+  font-size: 2.2rem;
+  color: var(--verde-principal);
+}
+
+.pdf-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+}
+
+.pdf-text {
+  font-size: 0.9rem;
+  color: var(--gris-neutro);
+}
+
+/* =========================
+   FOOTER AMITHABA
+========================= */
+.footer {
+  background-color: var(--verde-oscuro);
+  padding: 2rem 0 1.4rem;
+  text-align: center;
+}
+
+.footer-logo-wrap {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 0.8rem;
+  border-radius: 50%;
+  background: #7da07f98;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-logo-main {
+  width: 80px;
+  opacity: 0.95;
+}
+
+.footer-phrase {
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 0.9rem;
+}
+
+.footer-divider {
+  width: 60px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.35);
+  margin: 0 auto 0.8rem;
+}
+
+.footer-copy {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 0.6rem;
+}
+
+.footer-signature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.footer-logo-ms {
+  width: 26px;
+  opacity: 0.85;
+}
+
+/* =========================
+   ANIMACIONES
+========================= */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

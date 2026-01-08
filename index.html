@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Amitabha · Espacio Holístico</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="img/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="img/favicon/site.webmanifest">
+    <link rel="shortcut icon" href="img/favicon/favicon.ico">
+
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="bg-light border-bottom sticky-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <!-- LOGO -->
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+                    <img src="img/logo2.png" alt="Amithaba" class="logo-img">
+                    <h1 class="logo-text">Amithaba</h1>
+                </a>
+
+                <!-- TOGGLE MOBILE -->
+                <button class="navbar-toggler border-0 d-lg-none" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#menuMobile" aria-controls="menuMobile" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- NAV DESKTOP -->
+                <div class="collapse navbar-collapse justify-content-end d-none d-lg-flex">
+                    <ul class="navbar-nav align-items-center gap-lg-4">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre">Sobre</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#programas">Programas</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+    <!-- OFFCANVAS MOBILE -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="menuMobile" aria-labelledby="menuMobileLabel">
+
+        <!-- HEADER OFFCANVAS -->
+        <div class="offcanvas-header justify-content-center position-relative">
+            <img src="img/logo2.png" alt="Amithaba" class="logo-img">
+            <button type="button" class="btn-close position-absolute end-0 me-3" data-bs-dismiss="offcanvas"
+                aria-label="Cerrar">
+            </button>
+        </div>
+
+        <!-- BODY OFFCANVAS -->
+        <div class="offcanvas-body">
+            <nav class="nav flex-column gap-3 text-start">
+
+                <a class="nav-link" href="#inicio">Inicio</a>
+                <a class="nav-link" href="#sobre">Sobre</a>
+                <a class="nav-link" href="#servicios">Servicios</a>
+                <a class="nav-link" href="#programas">Programas</a>
+                <a class="nav-link" href="#contacto">Contacto</a>
+
+                <a href="https://wa.me/549XXXXXXXXXX" target="_blank" class="btn btn-primary mt-4">
+                    <i class="bi bi-whatsapp me-2"></i> WhatsApp
+                </a>
+
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <section id="inicio" class="hero hero-image text-center">
+                <div class="container py-5 hero-content">
+                    <img src="img/logo2.png" class="hero-logo mb-4" alt="Amithaba">
+
+                    <h2 class="mb-3">Un espacio para recordar quién sos</h2>
+
+                    <p class="lead">
+                        Psicología espiritual · Numerología · Conciencia expansiva
+                    </p>
+
+                    <a href="#contacto" class="btn btn-primary mt-3">
+                        Agendar consulta
+                    </a>
+                </div>
+            </section>
+
+
+            <section id="sobre" class="section fade-in pb-5">
+
+                <div class="container py-5 text-center">
+
+                    <h2 class="section-title">Sobre Amithaba</h2>
+                    <div class="d-flex justify-content-center align-items-center gap-2 my-3 text-muted">
+                        <span class="flex-grow-1 border-top"></span>
+                        <i class="bi bi-flower1"></i>
+                        <span class="flex-grow-1 border-top"></span>
+                    </div>
+
+                    <p class="section-intro col-md-9 mx-auto">
+                        Amithaba es un espacio de transformación consciente donde mente,
+                        emoción y energía se integran para acompañar procesos de expansión personal.
+                    </p>
+
+                    <p class="section-text col-md-8 mx-auto">
+                        A través de una mirada integradora y respetuosa, se acompaña a cada persona
+                        en su propio camino hacia la claridad interior, el equilibrio emocional
+                        y una forma más coherente de habitar la vida.
+                    </p>
+
+                    <p class="section-highlight">
+                        Presencia · Conciencia · Expansión interior
+                    </p>
+
+
+                </div>
+            </section>
+
+            <!-- SERVICIOS -->
+            <section id="servicios" class="section section-soft fade-in">
+                <div class="container py-5">
+
+                    <h2 class="text-center section-title mb-2">Servicios</h2>
+
+                    <p class="text-center section-subtitle mb-5">
+                        Acompañamientos diseñados para sostener procesos de transformación consciente.
+                    </p>
+
+                    <div class="row g-4">
+
+                        <!-- Servicio 1 -->
+                        <div class="col-md-4">
+                            <div class="service-card text-center h-100">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-person-heart"></i>
+                                </div>
+                                <h3 class="service-title">Consultas 1 a 1</h3>
+                                <p class="service-text">
+                                    Espacios personalizados de escucha, orientación y lectura consciente,
+                                    adaptados a tu momento vital.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Servicio 2 -->
+                        <div class="col-md-4">
+                            <div class="service-card text-center h-100">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-mortarboard"></i>
+                                </div>
+                                <h3 class="service-title">Cursos Online</h3>
+                                <p class="service-text">
+                                    Formaciones en numerología y psicología espiritual para profundizar
+                                    el autoconocimiento y la expansión personal.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Servicio 3 -->
+                        <div class="col-md-4">
+                            <div class="service-card text-center h-100">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-stars"></i>
+                                </div>
+                                <h3 class="service-title">Acompañamiento Energético</h3>
+                                <p class="service-text">
+                                    Sostén energético y claridad interior para atravesar procesos de cambio
+                                    con mayor coherencia y equilibrio.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- PROGRAMAS PDF -->
+            <section id="programas" class="section section-soft fade-in">
+                <div class="container py-5 text-center">
+
+                    <h2 class="section-title mb-2">Programas descargables</h2>
+
+                    <p class="section-subtitle mb-5">
+                        Materiales en formato PDF para acompañar procesos de autoconocimiento
+                        y expansión consciente.
+                    </p>
+
+                    <div class="row justify-content-center g-4">
+
+                        <!-- Programa 1 -->
+                        <div class="col-md-4">
+                            <div class="pdf-card h-100">
+                                <div class="pdf-icon mb-3">
+                                    <i class="bi bi-file-earmark-text"></i>
+                                </div>
+                                <h3 class="pdf-title">Numerología Consciente</h3>
+                                <p class="pdf-text">
+                                    Introducción a la energía de los números y su influencia en los
+                                    ciclos personales y la misión del alma.
+                                </p>
+                                <a href="pdf/programa-numerologia.pdf" class="btn btn-outline-primary mt-3" download>
+                                    Descargar PDF
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Programa 2 -->
+                        <div class="col-md-4">
+                            <div class="pdf-card h-100">
+                                <div class="pdf-icon mb-3">
+                                    <i class="bi bi-file-earmark-text"></i>
+                                </div>
+                                <h3 class="pdf-title">Psicología Espiritual</h3>
+                                <p class="pdf-text">
+                                    Un recorrido integrador entre mente, emoción y conciencia
+                                    para comprender los procesos internos y mentales.
+                                </p>
+                                <a href="pdf/programa-psicologia.pdf" class="btn btn-outline-primary mt-3" download>
+                                    Descargar PDF
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Programa 3 -->
+                        <div class="col-md-4">
+                            <div class="pdf-card h-100">
+                                <div class="pdf-icon mb-3">
+                                    <i class="bi bi-file-earmark-text"></i>
+                                </div>
+                                <h3 class="pdf-title">Conciencia Expansiva</h3>
+                                <p class="pdf-text">
+                                    Prácticas y reflexiones para ampliar la percepción,
+                                    fortalecer la presencia y habitar la vida con mayor coherencia.
+                                </p>
+                                <a href="pdf/programa-conciencia.pdf" class="btn btn-outline-primary mt-3" download>
+                                    Descargar PDF
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- CONTACTO -->
+            <section id="contacto" class="section section-contact fade-in">
+                <div class="container py-5">
+
+                    <h2 class="section-title text-center mb-2">Contacto</h2>
+                    <p class="section-subtitle text-center mb-5">
+                        Completá el formulario y te contacto por WhatsApp para acompañarte.
+                    </p>
+
+                    <div class="row justify-content-center">
+                        <div class="col-md-8 col-lg-6">
+
+                            <div class="contact-card">
+
+                                <form id="contactForm">
+
+                                    <!-- Nombre -->
+                                    <div class="mb-3">
+                                        <label class="form-label">Nombre</label>
+                                        <input type="text" class="form-control" id="nombre" required>
+                                    </div>
+
+                                    <!-- WhatsApp -->
+                                    <div class="mb-3">
+                                        <label class="form-label">WhatsApp</label>
+                                        <input type="tel" class="form-control" id="telefono" placeholder="+54 11..."
+                                            required>
+                                    </div>
+
+                                    <!-- Tipo de acompañamiento -->
+                                    <div class="mb-4">
+                                        <label class="form-label d-block mb-2">¿Qué te interesa?</label>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="Consultas 1 a 1"
+                                                id="servicio1">
+                                            <label class="form-check-label" for="servicio1">
+                                                Consultas 1 a 1
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="Cursos Online"
+                                                id="servicio2">
+                                            <label class="form-check-label" for="servicio2">
+                                                Cursos Online
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox"
+                                                value="Acompañamiento Energético" id="servicio3">
+                                            <label class="form-check-label" for="servicio3">
+                                                Acompañamiento Energético
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- Tipo de consulta -->
+                                    <div class="mb-4">
+                                        <label class="form-label d-block mb-2">Tipo de consulta</label>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="tipoConsulta"
+                                                value="Información general" checked>
+                                            <label class="form-check-label">
+                                                Información general
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="tipoConsulta"
+                                                value="Inicio de proceso">
+                                            <label class="form-check-label">
+                                                Inicio de proceso
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="tipoConsulta"
+                                                value="Seguimiento">
+                                            <label class="form-check-label">
+                                                Seguimiento
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- Botón -->
+                                    <div class="text-center">
+                                        <button type="submit" class="btn btn-primary px-5">
+                                            Enviar por WhatsApp
+                                        </button>
+                                    </div>
+
+                                </form>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+    <footer class="footer">
+
+        <!-- Logo Amithaba -->
+        <div class="footer-brand">
+            <div class="footer-logo-wrap">
+                <img src="img/logo2.png" alt="Amithaba" class="footer-logo-main">
+            </div>
+
+            <div class="footer-phrase">
+                Conciencia · Presencia · Expansión
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <!-- Copy -->
+        <div class="footer-copy">
+            © Amithaba · Espacio Holístico
+        </div>
+
+        <!-- Firma Mylo Soul -->
+        <div class="footer-signature">
+            <span>Hecho con conciencia por</span>
+
+            <a href="https://www.instagram.com/mylosoul" target="_blank" rel="noopener"
+                aria-label="Instagram Mylo Soul">
+
+                <img src="img/mylosoul.png" alt="Mylo Soul" class="footer-logo-ms">
+            </a>
+        </div>
+
+
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
